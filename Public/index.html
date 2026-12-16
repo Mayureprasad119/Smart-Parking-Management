@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Parking Management</h1>
+        <p>IoT-Based Parking Monitoring System</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Total Slots</h3>
+                <p id="total">10</p>
+            </div>
+
+            <div class="card">
+                <h3>Available</h3>
+                <p id="available">10</p>
+            </div>
+
+            <div class="card">
+                <h3>Occupied</h3>
+                <p id="occupied">0</p>
+            </div>
+        </section>
+
+        <h2>Parking Slot Status</h2>
+        <section id="parkingSlots" class="parking-grid"></section>
+
+        <h2>Vehicle Simulation</h2>
+        <section class="controls">
+            <select id="slotSelect"></select>
+
+            <button onclick="updateSlot('occupied')">
+                Vehicle Entry
+            </button>
+
+            <button onclick="updateSlot('vacant')">
+                Vehicle Exit
+            </button>
+        </section>
+
+        <h2>Parking Activity History</h2>
+        <ul id="history"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

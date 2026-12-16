@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #1f2937;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header p {
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+h2 {
+    margin: 25px 0 15px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 30px;
+    margin-top: 12px;
+    color: #38bdf8;
+}
+
+.parking-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.slot {
+    padding: 25px 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.vacant {
+    background: #166534;
+}
+
+.occupied {
+    background: #991b1b;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button, select {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#history {
+    background: #1f2937;
+    padding: 20px 35px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .parking-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
